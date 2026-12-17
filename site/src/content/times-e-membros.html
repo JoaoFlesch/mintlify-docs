@@ -51,8 +51,11 @@ description: Organize sua operação em times, convide pessoas e defina o que ca
 	<step title="Informe o e-mail">
 		<p>Digite o e-mail da pessoa. Ela precisa ter uma conta no Trackup com esse e-mail para ver o time.</p>
 	</step>
+	<step title="Escolha os projetos">
+		<p>Em <strong>Acesso aos projetos</strong>, escolha <strong>Todos os projetos</strong> (inclui os criados depois) ou <strong>Projetos específicos</strong>. Com projetos específicos, selecione os projetos e marque as permissões de cada um. Um membro restrito que cria um projeto ganha todas as permissões nele.</p>
+	</step>
 	<step title="Escolha as permissões">
-		<p>Marque o que o membro pode fazer, área por área, ou use <strong>Selecionar todas</strong>.</p>
+		<p>Marque o que o membro pode fazer no time, área por área, ou use <strong>Selecionar todas</strong>.</p>
 		<shot src="img/membros-convite.png" caption="Convite de membro com permissões por área" todo="Diálogo Convidar membro com o e-mail de exemplo joao@upsurge.com.br (domínio borrado) e a lista de permissões por área (Projetos, Páginas, Links, Pixels, Filtro etc.) parcialmente marcada."></shot>
 	</step>
 	<step title="Convide">
@@ -68,9 +71,10 @@ description: Organize sua operação em times, convide pessoas e defina o que ca
 		<tr><td>Membro</td><td>Só o que estiver marcado nas permissões dele. Itens do menu sem permissão ficam ocultos.</td></tr>
 	</tbody>
 </table>
-<p>Para mudar as permissões de alguém, abra o membro na lista e clique em <strong>Salvar alterações</strong> depois de ajustar. Para tirar o acesso, use <strong>Remover</strong>.</p>
+<p>Para mudar as permissões de alguém, abra o membro na lista e clique em <strong>Salvar alterações</strong> depois de ajustar. Para tirar o acesso, use <strong>Remover</strong>. Quem concede acesso só concede o que tem: para dar acesso a todos os projetos, você precisa ter acesso a todos. A tabela de membros mostra a coluna de projetos de cada pessoa.</p>
+<p>Para sair de um time, use <strong>Sair do time</strong> na sua própria linha da tabela de membros ou em <strong>Configurações › Meu Time</strong>. Não é preciso a permissão de remover membros para sair.</p>
 <p>O número de membros é limitado pelo <a href="/assinatura">plano</a> do time.</p>
-<callout type="tip"><p>As permissões dos membros valem por área, para todos os projetos do time. Para que um cliente veja só a operação dele, mantenha cada cliente em um time separado. Para dar a um sistema ou agente de IA acesso a um único projeto, use uma <a href="/chaves-de-api">chave de API</a> restrita a esse projeto.</p></callout>
+<callout type="tip"><p>Para que um cliente ou colaborador veja só a operação dele, convide-o com <strong>Projetos específicos</strong>. Para dar a um sistema ou agente de IA acesso a um único projeto, use uma <a href="/chaves-de-api">chave de API</a> restrita a esse projeto.</p></callout>
 
 <h2>Próximos passos</h2>
 <cards>

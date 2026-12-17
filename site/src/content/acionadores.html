@@ -59,6 +59,7 @@ description: Envie eventos para pixels e webhooks quando o tráfego atender às 
 		<tr><td>O visitante veio de outro site</td><td>Referrer contém <code>yourdomain.com</code></td></tr>
 	</tbody>
 </table>
+<p>O valor de <strong>Tipo</strong> aceita qualquer nome de evento, não só os cinco padrão (<code>page_view</code>, <code>ad_click</code>, <code>add_to_cart</code>, <code>start_checkout</code> e <code>conversion</code>): digite o nome ou escolha uma sugestão. Em páginas servidas como link, o evento personalizado chega em <strong>Tipo customizado</strong>; em páginas que não são link (por exemplo, o script instalado direto no seu site), ele chega em <strong>Tipo</strong>.</p>
 <p>Para ações diferentes no mesmo evento, crie um acionador para cada caso. Todos os que corresponderem disparam.</p>
 
 <h2>Eventos personalizados</h2>
@@ -90,7 +91,7 @@ trackup('track', 'lead_form_submitted');
 	<li><strong>Método</strong>: <code>POST</code> (parâmetros em JSON) ou <code>GET</code> (parâmetros na query string).</li>
 	<li><strong>URL</strong> e <strong>Parâmetros</strong>: valores fixos ou tokens.</li>
 </ul>
-<p>Tokens disponíveis: <code>transaction_id</code>, <code>value</code>, <code>currency</code>, <code>visitor_id</code>, <code>email</code>, <code>phone</code>, <code>first_name</code>, <code>last_name</code>, <code>city</code>, <code>state</code>, <code>zip</code>, <code>country</code>, <code>utm_source</code>, <code>utm_medium</code>, <code>utm_campaign</code>, <code>utm_term</code>, <code>utm_content</code>, <code>sub1</code> a <code>sub8</code>, <code>network</code>, <code>url</code>, <code>referrer</code>, <code>type</code> e <code>custom_type</code>.</p>
+<p>Tokens disponíveis: <code>transaction_id</code>, <code>value</code>, <code>currency</code>, <code>visitor_id</code>, <code>email</code>, <code>phone</code>, <code>first_name</code>, <code>last_name</code>, <code>city</code>, <code>state</code>, <code>zip</code>, <code>country</code>, <code>utm_source</code>, <code>utm_medium</code>, <code>utm_campaign</code>, <code>utm_term</code>, <code>utm_content</code>, <code>sub1</code> a <code>sub8</code>, <code>network</code>, <code>url</code>, <code>referrer</code>, <code>type</code> e <code>custom_type</code>. Para enviar o <code>customData</code> do evento, use <code>{custom_data}</code> (o objeto inteiro, em JSON) ou <code>{custom_data.chave}</code> para um valor, com chaves aninhadas e posições de lista separadas por ponto, como <code>{custom_data.plan}</code> e <code>{custom_data.items.0.price}</code>. Uma chave que não existe vira texto vazio, sem erro. Os pixels não recebem o <code>customData</code>; só o webhook.</p>
 <code-block title="Exemplo: avisar o CRM a cada venda" lang="json">
 {
   "email": "{email}",

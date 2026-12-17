@@ -34,6 +34,7 @@ description: Acompanhe a jornada de cada visitante, do primeiro clique às compr
 <table>
 	<thead><tr><th>Aba</th><th>Conteúdo</th></tr></thead>
 	<tbody>
+		<tr><td>Jornada</td><td>Abre por padrão. Mostra, para cada compra, todas as visitas que levaram até ela (veja abaixo).</td></tr>
 		<tr><td>Geral</td><td>Identificação (nome, e-mail, telefone, endereço), atividade (primeira visita, país atual), dados de marketing e atividades recentes.</td></tr>
 		<tr><td>Requisições</td><td>Todos os acessos do visitante.</td></tr>
 		<tr><td>Conversões</td><td>Todas as conversões, com as abas <strong>Pagas</strong>, <strong>Reembolsos</strong> e <strong>Chargebacks</strong>.</td></tr>
@@ -41,6 +42,16 @@ description: Acompanhe a jornada de cada visitante, do primeiro clique às compr
 </table>
 <shot src="img/visitante-perfil.png" caption="Perfil de um visitante" todo="Perfil de visitante fictício na aba Geral: identificação com nome e e-mail fictícios, primeira visita, país, UTMs da primeira visita e a linha do tempo Atividades recentes com requisições e uma conversão."></shot>
 <callout type="note"><p>Se o mesmo e-mail ou telefone aparecer em outro acesso, o Trackup reconhece a pessoa. Use a busca por <strong>E-mail</strong> ou <strong>Telefone</strong> para achar um lead.</p></callout>
+
+<h2>Jornada até a compra</h2>
+<p>A aba <strong>Jornada</strong> reúne as visitas do visitante por compra, da mais recente para a primeira. Cada visita mostra de onde veio, o aparelho, a duração, as páginas vistas e o primeiro e o último clique.</p>
+<ul>
+	<li><strong>Origem:</strong> anúncio (com campanha, conjunto e anúncio), e-mail, busca orgânica, assistente de IA, rede social, outro site ou acesso direto. Sem nome sincronizado, a tela usa a UTM.</li>
+	<li><strong>Quando começa uma visita nova:</strong> depois de 30 minutos sem requisições, ou quando o visitante chega por outra origem (outro anúncio, click ID, UTM ou site externo). Navegar dentro das suas páginas não quebra a visita.</li>
+	<li><strong>Resumo:</strong> receita, número de compras, de visitas, tempo até a primeira compra e por onde o visitante veio primeiro. Visitas sem compra ficam em <strong>Sem compra ainda</strong>.</li>
+	<li><strong>Atalhos:</strong> <strong>Ver requisições</strong> abre a aba Requisições filtrada pelo período da visita. <strong>Ver conversões</strong> leva à aba Conversões.</li>
+</ul>
+<callout type="note"><p>A jornada lê as 2.000 requisições mais recentes do visitante, sem contar bots. Se houver mais, a tela avisa.</p></callout>
 
 <h2>Usos comuns</h2>
 <ul>

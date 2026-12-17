@@ -1,35 +1,71 @@
 ---
 title: Gerenciador de anúncios
 icon: megaphone
-description: Veja investimento e vendas reais de cada campanha, conjunto e anúncio da Meta em uma só tabela.
+description: Veja investimento e vendas reais de cada campanha, conjunto e anúncio da Meta, do Google e do TikTok em uma só página.
 ---
 <callout type="tip"><p><strong>Configure pela sua IA.</strong> Conecte seu assistente pelo <a href="/conectar-mcp">MCP</a> e peça: <em>"Quais anúncios gastaram mais de R$ 200 ontem sem vender?"</em></p></callout>
-<p>O Gerenciador de anúncios sincroniza suas contas da Meta e cruza os dados de entrega (investimento, impressões, cliques) com as vendas que o Trackup atribuiu a cada anúncio. Assim você vê ROAS e CPA com base em vendas confirmadas pela plataforma de venda, e não só no que o pixel reportou.</p>
-<callout type="note"><p>Disponível para Meta Ads. A atribuição depende dos parâmetros da <a href="/fontes-de-trafego">fonte de tráfego Meta</a> na URL dos anúncios.</p></callout>
+<p>O Gerenciador de anúncios sincroniza suas contas da Meta, do Google e do TikTok e cruza os dados de entrega (investimento, impressões, cliques) com as vendas que o Trackup atribuiu a cada anúncio. Assim você vê ROAS e CPA com base em vendas confirmadas pela plataforma de venda, e não só no que o pixel reportou.</p>
+<callout type="note"><p>Disponível para Meta Ads, Google Ads e TikTok Ads, todas na mesma página. A atribuição depende dos parâmetros <code>trk_cmpid</code>, <code>trk_asid</code> e <code>trk_aid</code> da <a href="/fontes-de-trafego">fonte de tráfego</a> na URL dos anúncios. Sem eles, as colunas de cliques, visitantes, vendas e receita ficam zeradas.</p></callout>
 
 <flow>
-	<fstep icon="megaphone" title="Meta Ads">Investimento, impressões e cliques</fstep>
-	<fstep icon="plug" title="Sincronização">Contas conectadas pelo Facebook</fstep>
+	<fstep icon="megaphone" title="Plataformas de anúncio">Investimento, impressões e cliques</fstep>
+	<fstep icon="plug" title="Sincronização">Contas conectadas por login</fstep>
 	<fstep icon="dollar" title="Vendas do Trackup">Atribuídas pelos IDs da URL do anúncio</fstep>
 	<fstep icon="chart" title="ROAS e CPA reais" tone="ok">Por campanha, conjunto e anúncio</fstep>
 </flow>
 
 <h2>Conectar a conta</h2>
-<steps>
-	<step title="Conecte o Facebook">
-		<p>Em <strong>Gerenciador de anúncios</strong>, clique em <strong>Conectar Facebook Ads</strong> e em <strong>Entrar com o Facebook</strong>. Autorize as permissões pedidas.</p>
-	</step>
-	<step title="Escolha as contas">
-		<p>Selecione uma ou mais contas de anúncio e clique em <strong>Conectar</strong>. A primeira sincronização pode levar alguns minutos.</p>
-		<shot src="img/ads-contas.png" caption="Seleção de contas de anúncio" todo="Modal Selecionar contas de anúncios com 3 contas fictícias, duas marcadas, e o botão Conectar 2 conta(s). Nomes de conta borrados."></shot>
-	</step>
-</steps>
+<p>Conecte cada plataforma em <strong>Gerenciador de anúncios</strong>. Você pode ter contas das três ao mesmo tempo.</p>
+<tabs>
+	<tab title="Meta">
+		<steps>
+			<step title="Conecte o Facebook">
+				<p>Clique em <strong>Conectar Facebook Ads</strong> e em <strong>Entrar com o Facebook</strong>. Autorize as permissões pedidas.</p>
+			</step>
+			<step title="Escolha as contas">
+				<p>Selecione uma ou mais contas de anúncio e clique em <strong>Conectar</strong>. A primeira sincronização pode levar alguns minutos.</p>
+				<shot src="img/ads-contas.png" caption="Seleção de contas de anúncio" todo="Modal Selecionar contas de anúncios com 3 contas fictícias, duas marcadas, e o botão Conectar 2 conta(s). Nomes de conta borrados."></shot>
+			</step>
+		</steps>
+	</tab>
+	<tab title="Google">
+		<steps>
+			<step title="Continue com o Google">
+				<p>Clique em <strong>Continuar com o Google</strong> e autorize a conta que tem acesso ao Google Ads. Para usar outra conta Google, clique em <strong>Conectar outra conta Google</strong>.</p>
+			</step>
+			<step title="Escolha as contas">
+				<p>Selecione as contas de anúncio e clique em <strong>Conectar</strong>.</p>
+			</step>
+		</steps>
+		<callout type="tip"><p>A conta Google é conectada uma vez e serve ao Gerenciador e ao <a href="/pixels">pixel do Google Ads</a>. Se você já conectou pelo pixel, o botão abre direto a escolha das contas de anúncio, sem novo consentimento. Se desconectar a conta de um lado (pela API), ela sai dos dois.</p></callout>
+	</tab>
+	<tab title="TikTok">
+		<steps>
+			<step title="Conecte o TikTok Ads">
+				<p>Clique em <strong>Conectar TikTok Ads</strong> e autorize o acesso com a conta de anunciante.</p>
+			</step>
+			<step title="Escolha as contas">
+				<p>Selecione as contas de anúncio autorizadas. Se nenhuma aparecer, autorize ao menos uma conta de anúncios no TikTok For Business e tente de novo.</p>
+			</step>
+		</steps>
+		<p>A sincronização roda a cada 30 minutos e traz campanhas, grupos e anúncios dos tipos Manual, Smart+ e Upgraded Smart+. Campanhas GMV Max entram quando a conta tem o TikTok Shop habilitado. Nas métricas diárias, as compras do site somam com as do TikTok Shop.</p>
+		<p>No TikTok você também pode pausar e ativar campanhas e editar o orçamento pelo Trackup. O orçamento diário de um grupo manual é agendado para o dia seguinte e aparece como agendado.</p>
+	</tab>
+</tabs>
+
+<h2>Cartões por plataforma</h2>
+<p>No topo, cada plataforma conectada tem um cartão com investimento, ROAS, cliques, checkouts e compras, e o próprio seletor de conta.</p>
+<ul>
+	<li>Clique em um cartão para ver só aquela plataforma. Com <strong>Shift</strong> pressionado, o clique soma outra plataforma. <strong>Ver todas</strong> volta à visão completa.</li>
+	<li>Abaixo dos cartões, o resumo mostra Investimento, Cliques, Checkouts, Compras, Receita e ROAS, com a parte de cada plataforma.</li>
+	<li>Na tabela, o logo da plataforma aparece ao lado do nome da campanha, com a conta embaixo.</li>
+</ul>
 
 <h2>Usar a tabela</h2>
 <shot src="img/ads-tabela.png" caption="Tabela de campanhas com vendas rastreadas" todo="Aba Campanhas com o resumo no topo (Investimento, Impressões, Cliques, Visitantes únicos, Vendas, Receita), 4 campanhas fictícias com Status, Investimento, Vendas, Receita, ROAS e CPA, e o indicador Última sincronização. Nomes de campanha borrados."></shot>
 <ul>
 	<li>Navegue pelas abas <strong>Campanhas</strong>, <strong>Conjuntos de anúncios</strong> e <strong>Anúncios</strong>. Selecionar linhas em uma aba filtra as seguintes.</li>
-	<li>Use o seletor de contas para ver uma ou várias contas juntas. Contas em outra moeda aparecem marcadas.</li>
+	<li>Use o seletor de contas de cada cartão para ver uma ou várias contas juntas. Contas em outra moeda aparecem marcadas.</li>
 	<li>Clique em <strong>Colunas</strong> para escolher e reordenar colunas.</li>
 	<li>Abra uma linha para ver o <strong>Detalhamento</strong> por dia, por país ou por dispositivo.</li>
 </ul>
@@ -51,5 +87,5 @@ description: Veja investimento e vendas reais de cada campanha, conjunto e anún
 <p>Acima da tabela, o Trackup destaca anúncios e campanhas que merecem atenção. Clique em <strong>Ver todos</strong> para abrir a lista completa.</p>
 
 <h2>Reconectar</h2>
-<p>Se a sessão da Meta expirar (por exemplo, depois de uma troca de senha) ou perder permissões, um aviso aparece no topo. Clique em <strong>Reconectar Meta</strong> com a mesma conta do Facebook.</p>
+<p>Se a sessão de uma plataforma expirar (por exemplo, depois de uma troca de senha) ou perder permissões, o cartão dela mostra <strong>Reconexão necessária</strong> e um botão <strong>Reconectar</strong>. Clique nele e entre com a mesma conta. Enquanto isso, os números dessa plataforma param de atualizar.</p>
 <p>O investimento das contas conectadas também alimenta as despesas do card <a href="/dashboards#lucro">Lucro</a>.</p>
